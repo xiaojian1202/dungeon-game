@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://cyxw86cioa1yq"]
+
+[ext_resource type="Script" uid="uid://bms60347xigro" path="res://Actors/Player/Player.gd" id="1_1"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_ech6m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4x03u"]
+size = Vector2(33.125, 32.671875)
+
+[node name="Player" type="CharacterBody2D"]
+collision_mask = 6
+script = ExtResource("1_1")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(32, 32)
+texture = SubResource("PlaceholderTexture2D_ech6m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_4x03u")
+
+[node name="WeaponHolder" type="Node2D" parent="."]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+enabled = false
